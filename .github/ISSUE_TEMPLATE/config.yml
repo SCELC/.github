@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: SCELC Support (Engage)
+    url: https://engage.scelc.org/hc/en-us/articles/38103681984660-How-do-I-submit-a-ticket-to-SCELC
+    about: SCELC libraries should submit support requests via Engage instead of GitHub. We cannot guarantee support here.

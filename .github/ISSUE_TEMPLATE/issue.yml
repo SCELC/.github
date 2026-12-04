@@ -1,0 +1,14 @@
+name: New issue
+description: Submit an issue (SCELC libraries should use Engage for support requests)
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We recommend SCELC libraries [submit support requests via Engage](https://engage.scelc.org/hc/en-us/articles/38103681984660-How-do-I-submit-a-ticket-to-SCELC) instead of GitHub. We cannot guarantee support for issues submitted here.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: Describe the issue...
+    validations:
+      required: true
