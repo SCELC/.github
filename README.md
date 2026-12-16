@@ -1,5 +1,5 @@
-# SCELC
+# SCELC GitHub Profile
 
-SCELC creates sustainable and tailored opportunities that serve our libraries today and in the future.
+See [profile/README.md](./profile/README.md) which displays on the [organization home page](https://github.com/SCELC).
 
-We recommend SCELC libraries [submit support requests via Engage](https://engage.scelc.org/hc/en-us/articles/38103681984660-How-do-I-submit-a-ticket-to-SCELC) instead of GitHub.
+This also contains an issue template with the same note about submitting tickets on Engage as opposed to through GitHub.
